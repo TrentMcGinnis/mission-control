@@ -21,7 +21,7 @@ server:
     type: Recreate
   image:
     repository: "ghcr.io/codewithcj/sparkyfitness-server"
-    tag: v1.12.1
+    tag: v1.13.2
   secrets:
     generate: false
     existingSecret: sparkyfitness-app
