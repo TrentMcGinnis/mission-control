@@ -4,6 +4,11 @@ metadata:
   name: immich
   namespace: flux-system
 spec:
+  # WORKAROUND UNTIL IMMICH CHANGES $REF IN VALUES.SCHEMA
+  install:
+    disableSchemaValidation: true
+  upgrade:
+    disableSchemaValidation: true
   interval: 10m
   releaseName: immich
   targetNamespace: immich
