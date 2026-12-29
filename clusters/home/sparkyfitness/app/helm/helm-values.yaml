@@ -21,7 +21,7 @@ server:
     type: Recreate
   image:
     repository: "ghcr.io/codewithcj/sparkyfitness-server"
-    tag: v1.13.2
+    tag: v1.14.1
   secrets:
     generate: false
     existingSecret: sparkyfitness-app
@@ -35,7 +35,7 @@ server:
 frontend:
   image:
     repository: "ghcr.io/codewithcj/sparkyfitness-frontend"
-    tag: v1.13.2
+    tag: v1.14.1
 ingress:
   enabled: false
 httpRoute:
